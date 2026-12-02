@@ -1,0 +1,18 @@
+{
+  "name": "agate",
+  "version": "1.0.0",
+  "title": "مكتبة agate للغة APL",
+  "description": "تحليل بيانات للصحفيين. كلمات عربية للغة APL تلف حزمة agate.",
+  "entry": "agate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agate"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agate"
+}
